@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>40° Laundry Services Alfonso | Fenway Commons Buildings, Alfonso, Cavite</title>
+  <meta name="description" content="40° Laundry Services in Fenway Commons Buildings, in front of La Prairie Village along Gen. Emilio Aguinaldo Hwy, Alfonso, Cavite. Staff-attended wash, dry, full service, and comforter care." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandBlue: '#264CA8',
+            brandBlueDark: '#1A367A',
+            brandBlueDeep: '#102352',
+            brandYellow: '#FFD200',
+            brandYellowSoft: '#FFFBEB',
+            brandSlate: '#0F172A',
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'DM Sans', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      color: #0F172A;
+      background-color: #F8FAFC;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif;
+    }
+    .page-view {
+      display: none;
+    }
+    .page-view.active {
+      display: block;
+      animation: fadeView 0.22s ease-out;
+    }
+    @keyframes fadeView {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    #mobile-drawer {
+      display: none;
+      z-index: 60;
+    }
+    #mobile-drawer.is-open {
+      display: block;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DryCleaningOrLaundry",
+    "name": "40° Laundry Services Alfonso",
+    "foundingDate": "2025",
+    "telephone": "+63-920-577-2977",
+    "priceRange": "₱70 - ₱330",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Fenway Commons Buildings, in front of La Prairie Village, Gen. Emilio Aguinaldo Hwy",
+      "addressLocality": "Alfonso",
+      "addressRegion": "Cavite",
+      "postalCode": "4123",
+      "addressCountry": "PH"
+    },
+    "hasMap": "https://maps.app.goo.gl/FY1rBZ7RNNGiy6MPA?g_st=ic",
+    "sameAs": [
+      "https://www.facebook.com/share/1CHiw8svah/?mibextid=wwXIfr"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="antialiased pb-20 md:pb-0">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Lockup -->
+      <button type="button" onclick="navigateTo('home')" class="flex items-center gap-3.5 text-left group focus:outline-none">
+        <div class="w-12 h-12 rounded-full bg-brandBlue border-2 border-brandYellow shadow-sm flex flex-col items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+          <span class="text-[8px] font-extrabold uppercase tracking-wider text-brandYellow leading-none">Fresh • Fast</span>
+          <span class="font-display text-base font-extrabold text-white leading-tight">40°</span>
+          <span class="text-[7px] font-bold uppercase tracking-wide text-slate-200 leading-none">Est. 2025</span>
+        </div>
+        <div>
+          <span class="block font-display text-base sm:text-lg font-extrabold text-brandBlue tracking-tight leading-tight">40° Laundry Services</span>
+          <span class="block text-xs font-medium text-slate-500">Fenway Commons • Alfonso, Cavite</span>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-1.5" aria-label="Primary Navigation">
+        <button type="button" data-nav="home" onclick="navigateTo('home')" class="nav-link px-4 py-2 rounded-xl text-sm font-semibold text-brandBlue bg-brandYellow/25 transition">Home</button>
+        <button type="button" data-nav="services" onclick="navigateTo('services')" class="nav-link px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brandBlue hover:bg-slate-100 transition">Services &amp; Rates</button>
+        <button type="button" data-nav="about" onclick="navigateTo('about')" class="nav-link px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brandBlue hover:bg-slate-100 transition">About Us</button>
+        <button type="button" data-nav="contact" onclick="navigateTo('contact')" class="nav-link px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-brandBlue hover:bg-slate-100 transition">Contact &amp; Book</button>
+      </nav>
+
+      <!-- Desktop Quick Actions + Mobile Menu Trigger -->
+      <div class="flex items-center gap-2.5">
+        <a href="tel:+639205772977" class="hidden lg:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-brandBlue border border-brandBlue/25 hover:bg-brandBlue/5 transition">
+          <span>0920 577 2977</span>
+        </a>
+        <button type="button" onclick="navigateTo('contact')" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-sm font-extrabold bg-brandYellow text-brandBlueDeep hover:brightness-95 transition shadow-xs">
+          Book Laundry
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-slate-200 bg-white text-brandBlue hover:bg-slate-50 active:scale-95 transition"
+        >
+          <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobile-drawer" class="md:hidden bg-white border-t border-slate-200 shadow-xl">
+      <div class="max-w-6xl mx-auto px-5 py-5 space-y-2">
+        <button type="button" data-nav="home" onclick="navigateTo('home'); closeMobileMenu();" class="nav-link w-full text-left px-4 py-3 rounded-xl text-base font-bold text-brandBlue bg-brandYellow/25">Home</button>
+        <button type="button" data-nav="services" onclick="navigateTo('services'); closeMobileMenu();" class="nav-link w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100">Services &amp; Rates</button>
+        <button type="button" data-nav="about" onclick="navigateTo('about'); closeMobileMenu();" class="nav-link w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100">About Us</button>
+        <button type="button" data-nav="contact" onclick="navigateTo('contact'); closeMobileMenu();" class="nav-link w-full text-left px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-100">Contact &amp; Book</button>
+
+        <div class="pt-4 mt-3 border-t border-slate-100 grid grid-cols-2 gap-3">
+          <a href="tel:+639205772977" class="flex items-center justify-center px-4 py-3 rounded-xl text-sm font-bold bg-brandBlue text-white">Call 0920 577 2977</a>
+          <a href="https://www.facebook.com/share/1CHiw8svah/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center px-4 py-3 rounded-xl text-sm font-bold bg-brandYellow text-brandBlueDeep">Facebook Page</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Status Strip -->
+  <div class="bg-brandBlue text-white text-xs sm:text-sm py-2.5 px-5 sm:px-8">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-brandYellow inline-block"></span>
+        <span class="font-medium">Fenway Commons Buildings, in front of La Prairie Village, Alfonso, Cavite</span>
+      </div>
+      <div class="text-slate-200 font-medium">
+        Mon–Sat: 9:00 AM – 7:00 PM • 100% Staff-Attended Care
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: HOME                                                          -->
+  <!-- ===================================================================== -->
+  <main id="view-home" class="page-view active">
+    <section class="py-12 sm:py-16 lg:py-20 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Hero Left Column -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-brandYellow/25 border border-brandYellow text-brandBlueDeep text-xs sm:text-sm font-bold">
+            <span>Est. 2025</span>
+            <span>•</span>
+            <span>Fresh, Fast &amp; Clean in Alfonso</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-brandBlue leading-[1.12] tracking-tight">
+            Hassle-Free Staff-Attended Laundry in Alfonso, Cavite.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Located in <strong class="text-slate-900">Fenway Commons Buildings</strong>, <strong class="text-slate-900">in front of La Prairie Village</strong> along Gen. Emilio Aguinaldo Hwy. Every load—from quick 7kg washes to full service and comforters—is carefully handled by our team.
+          </p>
+
+          <div class="flex flex-wrap gap-3.5 pt-1">
+            <button type="button" onclick="navigateTo('contact')" class="px-6 py-3.5 rounded-2xl text-sm sm:text-base font-extrabold bg-brandYellow text-brandBlueDeep hover:brightness-95 transition shadow-sm">
+              Schedule Drop-Off / Pickup
+            </button>
+            <button type="button" onclick="navigateTo('services')" class="px-6 py-3.5 rounded-2xl text-sm sm:text-base font-bold bg-white text-brandBlue border border-slate-200 hover:border-brandBlue/40 hover:bg-slate-50 transition">
+              See Full Price List
+            </button>
+          </div>
+
+          <!-- 3 Core Service Highlights -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-2xs space-y-1.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Max 7kg / Load</span>
+              <h2 class="font-display text-lg font-extrabold text-brandBlue">Wash Only</h2>
+              <p class="text-2xl font-extrabold text-slate-900">₱70.00</p>
+              <p class="text-xs text-slate-500 leading-relaxed">Staff-washed in sanitized modern machines.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-2xs space-y-1.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">40 Mins • Max 7kg</span>
+              <h2 class="font-display text-lg font-extrabold text-brandBlue">Dry Only</h2>
+              <p class="text-2xl font-extrabold text-slate-900">₱120.00</p>
+              <p class="text-xs text-slate-500 leading-relaxed">Warm, even drying handled by our crew.</p>
+            </div>
+
+            <div class="bg-brandBlue p-5 rounded-2xl border border-brandBlue text-white shadow-sm space-y-1.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-brandYellow">Most Popular</span>
+              <h2 class="font-display text-lg font-extrabold text-white">Full Service</h2>
+              <p class="text-2xl font-extrabold text-brandYellow">₱250.00</p>
+              <p class="text-xs text-slate-200 leading-relaxed">Wash, dry, fold + detergent &amp; fabric conditioner.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Quick Rate Estimator -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-7 space-y-6">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-4">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-brandBlue">Quick Calculator</span>
+                <h2 class="font-display text-xl font-extrabold text-slate-900 mt-0.5">Estimate Your Laundry</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-brandYellow/30 text-brandBlueDeep">Max 7kg / load</span>
+            </div>
+
+            <!-- Step 1: Base Service -->
+            <div class="space-y-2.5">
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">1. Choose Load Service</label>
+              <div class="grid grid-cols-3 gap-2.5">
+                <button type="button" data-service="full" onclick="selectService('full')" class="svc-btn p-3 rounded-2xl border-2 border-brandBlue bg-brandBlue/5 text-left transition">
+                  <span class="block text-xs font-extrabold text-brandBlue">Full Service</span>
+                  <span class="block text-sm font-extrabold text-slate-900 mt-0.5">₱250</span>
+                  <span class="block text-[11px] text-slate-500 mt-0.5">Wash+Dry+Fold</span>
+                </button>
+                <button type="button" data-service="wash" onclick="selectService('wash')" class="svc-btn p-3 rounded-2xl border border-slate-200 bg-white text-left hover:border-brandBlue/40 transition">
+                  <span class="block text-xs font-bold text-slate-700">Wash Only</span>
+                  <span class="block text-sm font-extrabold text-slate-900 mt-0.5">₱70</span>
+                  <span class="block text-[11px] text-slate-500 mt-0.5">Up to 7kg</span>
+                </button>
+                <button type="button" data-service="dry" onclick="selectService('dry')" class="svc-btn p-3 rounded-2xl border border-slate-200 bg-white text-left hover:border-brandBlue/40 transition">
+                  <span class="block text-xs font-bold text-slate-700">Dry Only</span>
+                  <span class="block text-sm font-extrabold text-slate-900 mt-0.5">₱120</span>
+                  <span class="block text-[11px] text-slate-500 mt-0.5">40 mins</span>
+                </button>
+              </div>
+              <p id="full-service-note" class="text-xs font-semibold text-brandBlue bg-brandYellow/20 px-3.5 py-2 rounded-xl">
+                Full Service already includes Detergent &amp; Fabric Conditioner per load.
+              </p>
+            </div>
+
+            <!-- Step 2: Load Counter -->
+            <div class="flex items-center justify-between bg-slate-50 border border-slate-200/80 rounded-2xl px-4 py-3.5">
+              <div>
+                <span class="block text-sm font-extrabold text-slate-900">Number of Loads</span>
+                <span class="block text-xs text-slate-500">Set to 0 for comforter-only orders</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="adjustLoads(-1)" aria-label="Decrease loads" class="w-10 h-10 rounded-xl bg-white border border-slate-300 text-lg font-extrabold text-slate-800 hover:bg-slate-100 active:scale-95 transition">−</button>
+                <span id="load-count" class="w-7 text-center font-display text-lg font-extrabold text-brandBlue">1</span>
+                <button type="button" onclick="adjustLoads(1)" aria-label="Increase loads" class="w-10 h-10 rounded-xl bg-brandBlue text-white text-lg font-extrabold hover:bg-brandBlueDark active:scale-95 transition">+</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Add-Ons & Additional Fabcon -->
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">2. Add-Ons &amp; Extra Fabcon</label>
+                <span class="text-[11px] font-semibold text-slate-400">Tap to toggle</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" id="addon-detergent" data-addon="detergent" onclick="toggleAddon('detergent')" class="addon-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:border-brandBlue/40 transition">
+                  + Detergent ₱20
+                </button>
+                <button type="button" id="addon-fabcon" data-addon="fabcon" onclick="toggleAddon('fabcon')" class="addon-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:border-brandBlue/40 transition">
+                  + Additional Fabcon ₱15
+                </button>
+                <button type="button" id="addon-extradry" data-addon="extradry" onclick="toggleAddon('extradry')" class="addon-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:border-brandBlue/40 transition">
+                  + Extra Dry 15m ₱50
+                </button>
+                <button type="button" id="addon-bleach" data-addon="bleach" onclick="toggleAddon('bleach')" class="addon-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:border-brandBlue/40 transition">
+                  + Bleach ₱10
+                </button>
+                <button type="button" id="addon-plastic" data-addon="plastic" onclick="toggleAddon('plastic')" class="addon-btn px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:border-brandBlue/40 transition">
+                  + Plastic ₱5
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 4: Multiple Comforter Sizes -->
+            <div class="space-y-2.5 border-t border-slate-100 pt-4">
+              <div class="flex items-center justify-between">
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-500">3. Comforters (Multiple Sizes OK)</label>
+                <span id="comforter-summary-badge" class="text-xs font-bold text-brandBlue">None added</span>
+              </div>
+              <div class="divide-y divide-slate-100 rounded-2xl border border-slate-200/80 bg-slate-50/70 px-3.5">
+                <div class="py-2.5 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Single Comforter</span>
+                    <span class="text-xs text-slate-500 ml-1.5">₱250</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="adjustComforter('single', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">−</button>
+                    <span id="comp-single" class="w-5 text-center text-sm font-extrabold text-slate-900">0</span>
+                    <button type="button" onclick="adjustComforter('single', 1)" class="w-7 h-7 rounded-lg bg-brandBlue text-white font-bold hover:bg-brandBlueDark">+</button>
+                  </div>
+                </div>
+
+                <div class="py-2.5 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Double Comforter</span>
+                    <span class="text-xs text-slate-500 ml-1.5">₱275</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="adjustComforter('double', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">−</button>
+                    <span id="comp-double" class="w-5 text-center text-sm font-extrabold text-slate-900">0</span>
+                    <button type="button" onclick="adjustComforter('double', 1)" class="w-7 h-7 rounded-lg bg-brandBlue text-white font-bold hover:bg-brandBlueDark">+</button>
+                  </div>
+                </div>
+
+                <div class="py-2.5 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">Queen Comforter</span>
+                    <span class="text-xs text-slate-500 ml-1.5">₱290</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="adjustComforter('queen', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">−</button>
+                    <span id="comp-queen" class="w-5 text-center text-sm font-extrabold text-slate-900">0</span>
+                    <button type="button" onclick="adjustComforter('queen', 1)" class="w-7 h-7 rounded-lg bg-brandBlue text-white font-bold hover:bg-brandBlueDark">+</button>
+                  </div>
+                </div>
+
+                <div class="py-2.5 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">King Comforter</span>
+                    <span class="text-xs text-slate-500 ml-1.5">₱310</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="adjustComforter('king', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">−</button>
+                    <span id="comp-king" class="w-5 text-center text-sm font-extrabold text-slate-900">0</span>
+                    <button type="button" onclick="adjustComforter('king', 1)" class="w-7 h-7 rounded-lg bg-brandBlue text-white font-bold hover:bg-brandBlueDark">+</button>
+                  </div>
+                </div>
+
+                <div class="py-2.5 flex items-center justify-between gap-2">
+                  <div>
+                    <span class="text-xs sm:text-sm font-bold text-slate-800">California King Comforter</span>
+                    <span class="text-xs text-slate-500 ml-1.5">₱330</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="adjustComforter('calking', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-slate-700 hover:bg-slate-100">−</button>
+                    <span id="comp-calking" class="w-5 text-center text-sm font-extrabold text-slate-900">0</span>
+                    <button type="button" onclick="adjustComforter('calking', 1)" class="w-7 h-7 rounded-lg bg-brandBlue text-white font-bold hover:bg-brandBlueDark">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Total & Handoff -->
+            <div class="bg-brandBlueDeep text-white rounded-2xl p-4 sm:p-5 space-y-3">
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-300">Estimated Total</span>
+                <span id="est-total" class="font-display text-3xl font-extrabold text-brandYellow">₱250.00</span>
+              </div>
+              <p id="est-breakdown" class="text-xs text-slate-300 leading-relaxed">
+                1× Full Service (₱250.00)
+              </p>
+              <button type="button" onclick="bookFromEstimator()" class="w-full py-3 px-4 rounded-xl bg-brandYellow text-brandBlueDeep font-extrabold text-sm hover:brightness-95 transition">
+                Book This Estimate →
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Local Convenience Strip -->
+    <section class="bg-white border-y border-slate-200 py-12 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+          <h3 class="font-display text-base font-extrabold text-brandBlue">Easy Landmark Access</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Find us at <strong class="text-slate-900">Fenway Commons Buildings</strong>, <strong class="text-slate-900">in front of La Prairie Village</strong> along Gen. Emilio Aguinaldo Hwy in Alfonso, Cavite.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+          <h3 class="font-display text-base font-extrabold text-brandBlue">Handled by Our Team</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            No self-service hassle—our staff loads, monitors, and cares for your laundry with clear, upfront pricing.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-2">
+          <h3 class="font-display text-base font-extrabold text-brandBlue">Open Monday to Saturday</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Drop off or call <a href="tel:+639205772977" class="font-bold text-brandBlue underline">0920 577 2977</a> from <strong class="text-slate-900">9:00 AM to 7:00 PM</strong>, Monday through Saturday.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: SERVICES & RATES                                              -->
+  <!-- ===================================================================== -->
+  <main id="view-services" class="page-view">
+    <section class="py-12 sm:py-16 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto space-y-12">
+        <div class="space-y-3 max-w-2xl">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brandBlue">Official Price List</span>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-brandBlue">Staff-Attended Services &amp; Rates</h1>
+          <p class="text-base text-slate-600 leading-relaxed">
+            All load services are handled by our staff with a maximum of <strong class="text-slate-900">7 kg per load</strong>.
+          </p>
+        </div>
+
+        <!-- Core Load Services -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between space-y-5">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Max 7 kg / Load</span>
+              <h2 class="font-display text-xl font-extrabold text-brandBlue">Wash Only</h2>
+              <p class="font-display text-3xl font-extrabold text-slate-900">₱70.00</p>
+              <p class="text-sm text-slate-600 leading-relaxed">Staff-attended machine wash up to 7 kg per load. Add detergent, fabric conditioner, or bleach as needed.</p>
+            </div>
+            <button type="button" onclick="presetBooking('Wash Only (₱70.00 / max 7kg)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 text-brandBlue font-bold text-sm hover:bg-brandYellow/30 transition">Book Wash Only</button>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between space-y-5">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">40 Mins • Max 7 kg</span>
+              <h2 class="font-display text-xl font-extrabold text-brandBlue">Dry Only</h2>
+              <p class="font-display text-3xl font-extrabold text-slate-900">₱120.00</p>
+              <p class="text-sm text-slate-600 leading-relaxed">40-minute staff-attended dryer cycle for up to 7 kg per load, or pair with Extra Dry 15 mins when needed.</p>
+            </div>
+            <button type="button" onclick="presetBooking('Dry Only - 40 Mins (₱120.00 / max 7kg)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 text-brandBlue font-bold text-sm hover:bg-brandYellow/30 transition">Book Dry Only</button>
+          </div>
+
+          <div class="bg-brandBlue rounded-2xl border border-brandBlue p-6 text-white flex flex-col justify-between space-y-5 shadow-sm">
+            <div class="space-y-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-brandYellow">Complete Care • Max 7 kg</span>
+              <h2 class="font-display text-xl font-extrabold text-white">Full Service</h2>
+              <p class="font-display text-3xl font-extrabold text-brandYellow">₱250.00</p>
+              <p class="text-sm text-slate-200 leading-relaxed">Includes wash, dry, neat folding, detergent, and fabric conditioner for up to 7 kg per load.</p>
+            </div>
+            <button type="button" onclick="presetBooking('Full Service (₱250.00 / max 7kg - includes detergent & fabcon)')" class="w-full py-2.5 px-4 rounded-xl bg-brandYellow text-brandBlueDeep font-extrabold text-sm hover:brightness-95 transition">Book Full Service</button>
+          </div>
+        </div>
+
+        <!-- Add-Ons & Comforters Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 space-y-4">
+            <h2 class="font-display text-xl font-extrabold text-brandBlue">Add-Ons &amp; Supplies</h2>
+            <div class="divide-y divide-slate-100 text-sm">
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Detergent</span>
+                <span class="font-extrabold text-slate-900">₱20.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Fabric Conditioner</span>
+                <span class="font-extrabold text-slate-900">₱15.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Bleach</span>
+                <span class="font-extrabold text-slate-900">₱10.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Plastic</span>
+                <span class="font-extrabold text-slate-900">₱5.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Extra Dry (15 Mins)</span>
+                <span class="font-extrabold text-slate-900">₱50.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 space-y-4">
+            <h2 class="font-display text-xl font-extrabold text-brandBlue">Comforter Rates</h2>
+            <div class="divide-y divide-slate-100 text-sm">
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Single Comforter</span>
+                <span class="font-extrabold text-slate-900">₱250.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Double Comforter</span>
+                <span class="font-extrabold text-slate-900">₱275.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">Queen Comforter</span>
+                <span class="font-extrabold text-slate-900">₱290.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">King Comforter</span>
+                <span class="font-extrabold text-slate-900">₱310.00</span>
+              </div>
+              <div class="py-3 flex items-center justify-between">
+                <span class="font-semibold text-slate-800">California King Comforter</span>
+                <span class="font-extrabold text-slate-900">₱330.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: ABOUT US                                                      -->
+  <!-- ===================================================================== -->
+  <main id="view-about" class="page-view">
+    <section class="py-12 sm:py-16 px-5 sm:px-8">
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-white rounded-3xl border border-slate-200 p-7 sm:p-11 shadow-2xs space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brandYellow/25 text-brandBlueDeep text-xs font-extrabold uppercase tracking-wider">
+            About 40° Laundry Services
+          </div>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-brandBlue">About Us</h1>
+          <p class="text-base sm:text-lg text-slate-700 leading-relaxed">
+            Founded in 2025, 40° Laundry Services was built to make laundry day completely hassle-free for busy individuals, students, and families. We combine modern, sanitized machines with gentle fabric care to ensure your clothes come back fresh, fast, and clean every single visit. From quick 7kg washes to full-service care complete with premium detergent and fabric conditioner, we treat every garment like our own, so you can spend less time worrying about chores and more time focusing on what matters most.
+          </p>
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-600">
+            <span><strong class="text-slate-900">Location:</strong> Fenway Commons Buildings, in front of La Prairie Village, Alfonso, Cavite</span>
+            <button type="button" onclick="navigateTo('contact')" class="px-5 py-2.5 rounded-xl bg-brandBlue text-white font-bold hover:bg-brandBlueDark transition">
+              Get in Touch →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 4: CONTACT & BOOKING                                             -->
+  <!-- ===================================================================== -->
+  <main id="view-contact" class="page-view">
+    <section class="py-12 sm:py-16 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto space-y-10">
+        <div class="space-y-2 max-w-2xl">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brandBlue">Visit or Message Us</span>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-brandBlue">Contact &amp; Laundry Booking</h1>
+          <p class="text-base text-slate-600">
+            Located in <strong class="text-slate-900">Fenway Commons Buildings</strong>, <strong class="text-slate-900">in front of La Prairie Village</strong>, Alfonso, Cavite.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Booking Form -->
+          <div class="lg:col-span-6 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-2xs">
+            <h2 class="font-display text-xl font-extrabold text-brandBlue mb-5">Send a Booking Request</h2>
+            <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="space-y-4">
+              <div>
+                <label for="customer-name" class="block text-sm font-bold text-slate-800 mb-1.5">Your Name</label>
+                <input id="customer-name" type="text" required placeholder="e.g., Maria Santos" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue" />
+              </div>
+
+              <div>
+                <label for="customer-phone" class="block text-sm font-bold text-slate-800 mb-1.5">Mobile Number</label>
+                <input id="customer-phone" type="tel" required placeholder="e.g., 0917 000 0000" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue" />
+              </div>
+
+              <div>
+                <label for="customer-service" class="block text-sm font-bold text-slate-800 mb-1.5">Service / Estimate Summary</label>
+                <textarea id="customer-service" rows="3" placeholder="e.g., 2× Full Service loads or Queen Comforter" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue"></textarea>
+              </div>
+
+              <div>
+                <label for="customer-notes" class="block text-sm font-bold text-slate-800 mb-1.5">Additional Notes (Optional)</label>
+                <input id="customer-notes" type="text" placeholder="Preferred drop-off time or special instructions" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brandBlue" />
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-brandYellow text-brandBlueDeep font-extrabold text-sm hover:brightness-95 transition">
+                Prepare Message for 40° Laundry
+              </button>
+            </form>
+
+            <!-- Ready-to-Send Box -->
+            <div id="booking-output" class="hidden mt-6 p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-brandBlue">Message Ready</p>
+              <pre id="booking-summary-text" class="text-xs text-slate-700 whitespace-pre-wrap font-sans bg-white p-3.5 rounded-xl border border-slate-200"></pre>
+              <div class="flex flex-wrap gap-2.5">
+                <a id="sms-handoff-link" href="sms:+639205772977" class="px-4 py-2.5 rounded-xl bg-brandBlue text-white text-xs font-bold hover:bg-brandBlueDark transition">
+                  Send via SMS
+                </a>
+                <button type="button" onclick="copyBookingMessage()" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-800 text-xs font-bold hover:bg-slate-100 transition">
+                  Copy for Messenger / Viber
+                </button>
+                <a href="https://www.facebook.com/share/1CHiw8svah/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-brandYellow text-brandBlueDeep text-xs font-extrabold hover:brightness-95 transition">
+                  Open Facebook Page
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location & Map Card -->
+          <div class="lg:col-span-6 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-2xs space-y-5">
+            <div class="space-y-1.5">
+              <h2 class="font-display text-xl font-extrabold text-brandBlue">Location &amp; Hours</h2>
+              <p class="text-sm text-slate-700 font-semibold">
+                Fenway Commons Buildings, in front of La Prairie Village
+              </p>
+              <p class="text-sm text-slate-600">
+                Gen. Emilio Aguinaldo Hwy, Alfonso, 4123 Cavite
+              </p>
+              <p class="text-sm text-slate-600">
+                Hours: <strong class="text-slate-900">Mon–Sat, 9:00 AM – 7:00 PM</strong> • Phone: <a href="tel:+639205772977" class="font-bold text-brandBlue">0920 577 2977</a>
+              </p>
+            </div>
+
+            <div class="rounded-2xl overflow-hidden border border-slate-200 h-72 bg-slate-100">
+              <iframe
+                title="40 Degrees Laundry Services Alfonso Map"
+                src="https://maps.google.com/maps?q=La%20Prairie%20Village%20Alfonso%20Cavite&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="flex flex-wrap gap-3">
+              <a
+                href="https://maps.app.goo.gl/FY1rBZ7RNNGiy6MPA?g_st=ic"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-brandBlue text-white text-sm font-bold hover:bg-brandBlueDark transition"
+              >
+                Open Pin in Google Maps
+              </a>
+              <a
+                href="https://www.facebook.com/share/1CHiw8svah/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-slate-100 text-brandBlue text-sm font-bold hover:bg-slate-200 transition"
+              >
+                Visit Facebook Page
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-brandBlueDeep text-slate-300 py-10 px-5 sm:px-8 mt-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="space-y-1">
+        <p class="font-display text-base font-extrabold text-white">40° Laundry Services Alfonso</p>
+        <p class="text-xs text-slate-400">Fenway Commons Buildings, in front of La Prairie Village, Alfonso, Cavite • Mon–Sat 9:00 AM – 7:00 PM</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-xs font-semibold">
+        <button type="button" onclick="navigateTo('home')" class="hover:text-brandYellow transition">Home</button>
+        <button type="button" onclick="navigateTo('services')" class="hover:text-brandYellow transition">Services &amp; Rates</button>
+        <button type="button" onclick="navigateTo('about')" class="hover:text-brandYellow transition">About Us</button>
+        <button type="button" onclick="navigateTo('contact')" class="hover:text-brandYellow transition">Contact &amp; Book</button>
+        <a href="https://www.facebook.com/share/1CHiw8svah/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="text-brandYellow hover:underline">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-slate-200 px-4 py-2.5 flex items-center gap-3">
+    <a href="tel:+639205772977" class="flex-1 py-2.5 px-3 rounded-xl bg-brandBlue text-white text-center text-xs font-extrabold">
+      Call 0920 577 2977
+    </a>
+    <button type="button" onclick="navigateTo('contact')" class="flex-1 py-2.5 px-3 rounded-xl bg-brandYellow text-brandBlueDeep text-center text-xs font-extrabold">
+      Book Laundry
+    </button>
+  </div>
+
+  <script>
+    const RATES = {
+      service: {
+        full: { label: 'Full Service', price: 250 },
+        wash: { label: 'Wash Only', price: 70 },
+        dry: { label: 'Dry Only (40 mins)', price: 120 },
+      },
+      addons: {
+        detergent: { label: 'Detergent', price: 20 },
+        fabcon: { label: 'Additional Fabcon', price: 15 },
+        extradry: { label: 'Extra Dry (15 mins)', price: 50 },
+        bleach: { label: 'Bleach', price: 10 },
+        plastic: { label: 'Plastic', price: 5 },
+      },
+      comforters: {
+        single: { label: 'Single Comforter', short: 'Single', price: 250 },
+        double: { label: 'Double Comforter', short: 'Double', price: 275 },
+        queen: { label: 'Queen Comforter', short: 'Queen', price: 290 },
+        king: { label: 'King Comforter', short: 'King', price: 310 },
+        calking: { label: 'Cal. King Comforter', short: 'Cal. King', price: 330 },
+      },
+    };
+
+    const state = {
+      service: 'full',
+      loads: 1,
+      addons: {
+        detergent: false,
+        fabcon: false,
+        extradry: false,
+        bleach: false,
+        plastic: false,
+      },
+      comforters: {
+        single: 0,
+        double: 0,
+        queen: 0,
+        king: 0,
+        calking: 0,
+      },
+    };
+
+    function navigateTo(viewName) {
+      document.querySelectorAll('.page-view').forEach((el) => {
+        el.classList.toggle('active', el.id === `view-${viewName}`);
+      });
+
+      document.querySelectorAll('.nav-link').forEach((btn) => {
+        const isCurrent = btn.getAttribute('data-nav') === viewName;
+        btn.classList.toggle('text-brandBlue', isCurrent);
+        btn.classList.toggle('bg-brandYellow/25', isCurrent);
+        btn.classList.toggle('font-bold', isCurrent);
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.getElementById('mobile-menu-btn');
+      const ham = document.getElementById('icon-hamburger');
+      const closeIcon = document.getElementById('icon-close');
+      drawer.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+      ham.classList.add('hidden');
+      closeIcon.classList.remove('hidden');
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.getElementById('mobile-menu-btn');
+      const ham = document.getElementById('icon-hamburger');
+      const closeIcon = document.getElementById('icon-close');
+      drawer.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+      ham.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = document.getElementById('mobile-drawer').classList.contains('is-open');
+      if (isOpen) {
+        closeMobileMenu();
+      } else {
+        openMobileMenu();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.getElementById('mobile-menu-btn');
+      if (drawer.classList.contains('is-open') && !drawer.contains(e.target) && !btn.contains(e.target)) {
+        closeMobileMenu();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMobileMenu();
+    });
+
+    function selectService(serviceKey) {
+      state.service = serviceKey;
+      document.querySelectorAll('.svc-btn').forEach((btn) => {
+        const active = btn.getAttribute('data-service') === serviceKey;
+        btn.classList.toggle('border-2', active);
+        btn.classList.toggle('border-brandBlue', active);
+        btn.classList.toggle('bg-brandBlue/5', active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-slate-200', !active);
+        btn.classList.toggle('bg-white', !active);
+      });
+
+      document.getElementById('full-service-note').classList.toggle('hidden', serviceKey !== 'full');
+      renderEstimator();
+    }
+
+    function adjustLoads(delta) {
+      state.loads = Math.max(0, Math.min(20, state.loads + delta));
+      renderEstimator();
+    }
+
+    function toggleAddon(addonKey) {
+      state.addons[addonKey] = !state.addons[addonKey];
+      const btn = document.getElementById(`addon-${addonKey}`);
+      const active = state.addons[addonKey];
+      btn.classList.toggle('bg-brandBlue', active);
+      btn.classList.toggle('text-white', active);
+      btn.classList.toggle('border-brandBlue', active);
+      btn.classList.toggle('bg-white', !active);
+      btn.classList.toggle('text-slate-700', !active);
+      btn.classList.toggle('border-slate-200', !active);
+      renderEstimator();
+    }
+
+    function adjustComforter(sizeKey, delta) {
+      state.comforters[sizeKey] = Math.max(0, Math.min(20, state.comforters[sizeKey] + delta));
+      renderEstimator();
+    }
+
+    function computeEstimate() {
+      let total = 0;
+      const parts = [];
+
+      if (state.loads > 0) {
+        const svc = RATES.service[state.service];
+        const svcCost = svc.price * state.loads;
+        total += svcCost;
+        parts.push(`${state.loads}× ${svc.label} (₱${svcCost.toFixed(2)})`);
+      }
+
+      Object.keys(state.addons).forEach((key) => {
+        if (state.addons[key]) {
+          const addon = RATES.addons[key];
+          total += addon.price;
+          parts.push(`${addon.label} (₱${addon.price.toFixed(2)})`);
+        }
+      });
+
+      const compParts = [];
+      Object.keys(state.comforters).forEach((key) => {
+        const qty = state.comforters[key];
+        if (qty > 0) {
+          const comp = RATES.comforters[key];
+          const cost = comp.price * qty;
+          total += cost;
+          parts.push(`${qty}× ${comp.label} (₱${cost.toFixed(2)})`);
+          compParts.push(`${qty}× ${comp.short}`);
+        }
+      });
+
+      return {
+        total,
+        summaryText: parts.length ? `${parts.join(' + ')} — Est. Total: ₱${total.toFixed(2)}` : '₱0.00 selected',
+        breakdownText: parts.length ? parts.join(' • ') : 'Select loads, add-ons, or comforters above.',
+        comforterBadge: compParts.length ? compParts.join(', ') : 'None added',
+      };
+    }
+
+    function renderEstimator() {
+      document.getElementById('load-count').textContent = state.loads;
+      Object.keys(state.comforters).forEach((key) => {
+        document.getElementById(`comp-${key}`).textContent = state.comforters[key];
+      });
+
+      const result = computeEstimate();
+      document.getElementById('est-total').textContent = `₱${result.total.toFixed(2)}`;
+      document.getElementById('est-breakdown').textContent = result.breakdownText;
+      document.getElementById('comforter-summary-badge').textContent = result.comforterBadge;
+    }
+
+    function bookFromEstimator() {
+      const result = computeEstimate();
+      document.getElementById('customer-service').value = result.summaryText;
+      document.getElementById('customer-notes').value = '';
+      navigateTo('contact');
+    }
+
+    function presetBooking(label) {
+      document.getElementById('customer-service').value = label;
+      document.getElementById('customer-notes').value = '';
+      navigateTo('contact');
+    }
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('customer-name').value.trim();
+      const phone = document.getElementById('customer-phone').value.trim();
+      const service = document.getElementById('customer-service').value.trim();
+      const notes = document.getElementById('customer-notes').value.trim();
+
+      const lines = [
+        `Hi 40° Laundry Services Alfonso (Fenway Commons, in front of La Prairie Village)!`,
+        `Name: ${name}`,
+        `Mobile: ${phone}`,
+        service ? `Order / Estimate: ${service}` : '',
+        notes ? `Notes: ${notes}` : '',
+      ].filter(Boolean);
+
+      const message = lines.join('
+');
+      document.getElementById('booking-summary-text').textContent = message;
+      document.getElementById('sms-handoff-link').href = `sms:+639205772977?body=${encodeURIComponent(message)}`;
+      document.getElementById('booking-output').classList.remove('hidden');
+    }
+
+    function copyBookingMessage() {
+      const text = document.getElementById('booking-summary-text').textContent;
+      navigator.clipboard?.writeText(text);
+    }
+
+    renderEstimator();
+  </script>
+</body>
+</html>
